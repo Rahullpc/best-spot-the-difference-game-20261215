@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STOP THE THIEVES — every difference is a thief walking one stolen object off the edge of the picture</title>
+<meta name="description" content="A spot-the-difference game where every difference is a thief escaping with a stolen object. 144 scenes, 12 worlds, 1,296 thefts, 14 mutation kinds, 6 modes, 48 stamps.">
+<style>
+  html, body { margin: 0; padding: 0; background: #14102c; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         background: radial-gradient(1200px 700px at 50% 38%, #2e2060 0%, #14102c 70%); }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; display: block;
+           border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.65); cursor: crosshair; touch-action: none; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720" aria-label="Stop the Thieves game"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
